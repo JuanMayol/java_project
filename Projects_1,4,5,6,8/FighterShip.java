@@ -24,4 +24,4 @@ public class FighterShip extends Spacecraft {
     public void performAction() {
         System.out.println(vesselName + " locks onto target! Firing lasers at power level " + weaponPowerLevel + ".");
     }
-}
+} 

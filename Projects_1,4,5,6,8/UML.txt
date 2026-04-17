@@ -18,4 +18,4 @@
 | + FighterShip(vesselName: String,     |
 |               weaponPowerLevel: int)  |
 | + performAction() : void              |
------------------------------------------
+----------------------------------------- 
