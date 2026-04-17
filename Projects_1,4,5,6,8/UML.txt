@@ -1,0 +1,21 @@
+-----------------------------------------
+|              Spacecraft               |
+-----------------------------------------
+| # vesselName : String                 |
+| # hullIntegrity : int                 |
+-----------------------------------------
+| + Spacecraft(vesselName: String)      |
+| + displayStatus() : void              |
+| + performAction() : void              |
+-----------------------------------------
+                   ^
+                   | (Inherits / Extends)
+-----------------------------------------
+|             FighterShip               |
+-----------------------------------------
+| - weaponPowerLevel : int              |
+-----------------------------------------
+| + FighterShip(vesselName: String,     |
+|               weaponPowerLevel: int)  |
+| + performAction() : void              |
+-----------------------------------------

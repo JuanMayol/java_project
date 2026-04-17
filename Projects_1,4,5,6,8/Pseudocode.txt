@@ -1,0 +1,13 @@
+START Program
+  INITIALIZE an active fleet list to hold Spacecraft objects
+  
+  CREATE a standard Spacecraft named "CX-5 Cargo Cruiser"
+  CREATE a specialized FighterShip named "TILT-Interceptor" with a specific weapon power
+  
+  ADD both vessels to the active fleet list
+  
+  FOR EACH vessel in the active fleet list:
+    CALL displayStatus() to print the ship's stats
+    CALL performAction() to demonstrate inherited behavior
+  END FOR
+END Program
